@@ -1,3 +1,5 @@
+[![Built on make.fun](https://make.fun/badge.svg)](https://make.fun) [![Enter on make.fun](https://make.fun/badge-enter.svg)](https://make.fun/bounty/u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe)
+
 # GoBull.ai Waitlist Quote Post
 
 Entry for the make.fun bounty: Quote the GoBull.ai Waitlist Post, Win on Engagement.
